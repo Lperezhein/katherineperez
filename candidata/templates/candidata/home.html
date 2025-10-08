@@ -1,0 +1,45 @@
+{% extends 'candidata/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- Sección Héroe -->
+<header class="hero-section text-center text-white d-flex">
+    <div class="container my-auto">
+        <h1 class="display-1 hero-name">Katherine Pérez</h1>
+        <p class="display-5 hero-district">Distrito 10</p>
+        <div class="hero-number-box mt-4">
+            <span class="hero-number">B-58</span>
+        </div>
+    </div>
+</header>
+
+<!-- Sección de Presentación -->
+<section class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-4 text-center">
+            
+            <img src="{% static 'img/candidata.jpg' %}" class="img-fluid rounded-circle shadow mb-4 mb-lg-0" alt="Foto de Katherine Pérez">
+        </div>
+        <div class="col-lg-8">
+            <h2 class="mb-3">Por un Chile más verde y justo</h2>
+            <p class="lead">Soy Katherine Pérez, y mi compromiso es con nuestra gente y nuestro entorno. Con una trayectoria dedicada a la defensa del medio ambiente y la justicia social, quiero llevar tu voz al Congreso para construir un futuro sostenible para el Distrito 10 y para todo Chile.</p>
+            <p>Creo en la política cercana, transparente y participativa. Juntos podemos impulsar leyes que protejan nuestros recursos naturales, fomenten la economía local y garanticen una vida digna para todas y todos. ¡Súmate a este proyecto ecologista y ciudadano!</p>
+        </div>
+    </div>
+</section>
+
+<!-- Sección de Redes Sociales y Contacto -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h3 class="mb-4">¡Mantente en contacto!</h3>
+        <div class="social-icons mb-4">
+            <a href="https://facebook.com//profile.php?id=61580528876672" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <!--<a href="https://twitter.com/tu_usuario" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>-->
+            <a href="https://instagram.com/katherineperezdiputada/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <!--<a href="https://tiktok.com/tu_usuario" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>-->
+        </div>
+    </div>
+</section>
+
+{% endblock %}

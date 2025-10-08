@@ -1,0 +1,29 @@
+{% extends 'candidata/base.html' %}
+
+{% block content %}
+<div class="container my-5">
+    <h1 class="text-center mb-5">Actividades en el Territorio</h1>
+
+    <div class="row g-4">
+        {% for actividad in actividades %}
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                {% if actividad.imagen_principal %}
+                <img src="{{ actividad.imagen_principal.url }}" class="card-img-top" alt="{{ actividad.titulo }}">
+                {% endif %}
+                <div class="card-body">
+                    <h5 class="card-title">{{ actividad.titulo }}</h5>
+                    <p class="card-text text-muted">{{ actividad.fecha|date:"d \d\e F, Y" }} - {{ actividad.lugar }}</p>
+                    <p class="card-text">{{ actividad.descripcion|striptags|truncatewords:20 }}</p>
+                    <a href="{% url 'candidata:actividad_detail' pk=actividad.pk %}" class="btn btn-primary">Ver más</a>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col">
+            <p class="text-center">Próximamente publicaremos nuestras actividades.</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
